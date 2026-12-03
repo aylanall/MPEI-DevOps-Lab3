@@ -1,8 +1,8 @@
-\# Лабораторная работа 3: Нагрузочное тестирование массового создания событий
+# Лабораторная работа 3: Нагрузочное тестирование массового создания событий
 
 
 
-\## Описание
+## Описание
 
 
 
@@ -10,23 +10,23 @@
 
 
 
-\## Технологии
+## Технологии
 
 
 
-\- \*\*Фронтенд:\*\* HTML, CSS, JavaScript (Vanilla)
+- **Фронтенд:** HTML, CSS, JavaScript (Vanilla)
 
-\- \*\*Бэкенд:\*\* `ghcr.io/nelkor/moscow-events:latest`
+- **Бэкенд:** `ghcr.io/nelkor/moscow-events:latest`
 
-\- \*\*База данных:\*\* PostgreSQL + PostGIS (`postgis/postgis:17-3.5`)
+- **База данных:** PostgreSQL + PostGIS (`postgis/postgis:17-3.5`)
 
-\- \*\*Веб-сервер:\*\* NGINX
+- **Веб-сервер:** NGINX
 
-\- \*\*Оркестрация:\*\* Docker Compose
+- **Оркестрация:** Docker Compose
 
 
 
-\## Запуск
+## Запуск
 
 
 
@@ -60,7 +60,7 @@ docker compose up -d
 
 
 
-4\. Задать количество событий и размер пакета, нажать \*\*«Запустить тест»\*\*.
+4\. Задать количество событий и размер пакета, нажать **«Запустить тест»**.
 
 
 
@@ -76,11 +76,11 @@ docker compose down -v
 
 
 
-\## Возможные проблемы
+## Возможные проблемы
 
 
 
-\- `ports are not available` — порт занят. Измените в `compose.yml` порт `50000:80` на `8090:80` и откройте http://localhost:8090.
+- `ports are not available` — порт занят. Измените в `compose.yml` порт `50000:80` на `8090:80` и откройте http://localhost:8090.
 
-\- `502 Bad Gateway` — бэкенд не запустился. Проверьте логи: `docker compose logs backend`.
+- `502 Bad Gateway` — бэкенд не запустился. Проверьте логи: `docker compose logs backend`.
 
